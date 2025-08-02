@@ -1,0 +1,191 @@
+[2025-06-29 15:48:09] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-29 15:48:35] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-29 15:58:23] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - GET /api/products - ::1
+[2025-06-29 15:58:23] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - GET /api/products - ::1
+[2025-06-29 15:58:36] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - GET /api/products - ::1
+[2025-06-29 15:58:36] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - GET /api/products - ::1
+[2025-06-29 16:00:15] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::1
+[2025-06-29 16:17:04] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-29 16:17:18] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::1
+[2025-06-29 16:18:35] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::1
+[2025-06-29 16:32:29] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-29 16:32:59] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::1
+[2025-06-29 16:34:06] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-29 16:34:29] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::1
+[2025-06-29 16:35:25] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-29 16:37:03] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - GET /api/products - ::1
+[2025-06-29 16:37:03] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - GET /api/products - ::1
+[2025-06-29 16:37:08] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - GET /api/products - ::1
+[2025-06-29 16:37:08] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - GET /api/products - ::1
+[2025-06-29 16:37:33] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::1
+[2025-06-29 16:40:50] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::1
+[2025-06-29 16:44:15] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-29 16:44:59] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::1
+[2025-06-29 16:45:13] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::1
+[2025-06-29 16:46:41] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-29 16:48:11] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-29 16:49:26] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 16:52:47] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-29 16:53:00] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 16:53:01] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 16:53:02] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 16:53:02] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 16:53:03] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 16:53:03] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 16:53:03] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 16:53:03] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 16:53:03] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 16:53:04] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 16:53:04] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 16:53:04] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 16:53:04] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 16:53:05] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 16:53:06] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 16:53:06] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 16:53:06] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 16:53:06] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 16:53:06] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 16:53:07] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 16:53:07] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 16:53:07] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 16:53:07] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 16:53:07] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 16:53:08] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 16:53:08] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 16:53:08] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 16:53:08] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 16:53:08] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 16:53:09] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 16:53:09] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 16:53:09] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 16:53:09] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 16:53:09] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 16:53:10] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 16:53:10] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 16:53:10] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 16:53:10] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 16:53:10] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 16:55:14] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-29 16:56:47] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter - POST /api/auth/login - ::ffff:127.0.0.1
+[2025-06-29 17:00:50] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-29 17:03:52] ERROR: Not allowed by CORS - POST /api/auth/login - ::1
+[2025-06-29 17:04:00] ERROR: Not allowed by CORS - POST /api/auth/login - ::1
+[2025-06-29 17:11:27] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-29 17:11:44] ERROR: Not allowed by CORS - POST /api/auth/login - ::1
+[2025-06-29 20:01:33] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-29 20:02:47] ERROR: Not allowed by CORS - POST /api/auth/login - ::1
+[2025-06-29 20:04:40] ERROR: Not allowed by CORS - POST /api/auth/login - ::1
+[2025-06-29 20:05:12] ERROR: Not allowed by CORS - POST /api/auth/login - ::1
+[2025-06-29 20:10:43] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-29 20:12:39] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-29 20:13:27] ERROR: Not allowed by CORS - POST /api/auth/login - ::1
+[2025-06-29 20:13:53] ERROR: Not allowed by CORS - POST /api/auth/login - ::1
+[2025-06-29 20:14:40] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-29 20:17:15] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-29 20:18:49] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-29 20:19:06] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-29 20:29:40] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-29 20:31:18] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-29 20:39:49] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-29 20:40:01] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-29 20:48:30] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-29 22:36:02] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-29 22:36:17] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-29 22:37:32] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-29 22:44:00] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-29 22:46:25] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-29 22:57:30] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-30 12:46:00] ERROR: Expected property name or '}' in JSON at position 5 (line 2 column 3) - POST /api/products - ::ffff:127.0.0.1
+[2025-06-30 12:46:27] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-30 12:50:41] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-30 12:52:03] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-30 12:52:08] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-30 12:52:09] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-30 12:52:36] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-30 12:58:12] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-30 12:58:35] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-30 13:00:59] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-30 13:01:14] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-30 13:03:23] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-30 13:08:52] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-30 13:33:39] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-30 13:34:47] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-30 14:20:23] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-30 14:20:41] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-30 15:39:50] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-30 15:40:21] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-30 21:30:43] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-06-30 21:38:00] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-01 15:40:17] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-01 18:14:04] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-01 18:49:46] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-01 19:04:12] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-02 01:11:32] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-02 22:38:46] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-05 15:46:29] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-17 10:55:34] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-20 21:51:21] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-20 23:49:20] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-21 00:09:52] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-21 15:12:58] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-21 19:03:30] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-21 22:34:23] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-22 11:23:12] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-23 11:40:30] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-23 21:57:30] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-24 10:31:24] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-24 12:34:24] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-24 13:01:24] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-24 14:09:57] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-24 16:30:44] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-25 13:00:34] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-25 14:20:10] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-25 21:20:21] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-26 02:25:15] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-26 10:50:28] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-26 10:52:47] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-26 13:47:18] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-26 16:08:33] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-26 20:29:59] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-26 20:33:36] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-26 20:35:31] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-26 21:01:14] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-26 21:31:08] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-26 22:47:52] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-26 22:50:06] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-26 23:06:07] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-26 23:11:07] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-27 16:00:03] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-27 16:04:28] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-27 16:12:31] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-27 19:39:57] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-27 22:09:43] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-28 00:21:57] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-28 00:40:07] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-28 00:51:10] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-28 00:54:46] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-28 12:02:20] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-28 12:16:54] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-28 17:22:25] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-28 17:35:46] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-28 17:41:25] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-28 19:11:46] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-28 20:24:15] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-29 01:18:29] ERROR: Callback function is not available with promise clients. - GET /api/products - 127.0.0.1
+[2025-07-29 01:18:39] ERROR: Callback function is not available with promise clients. - GET /api/products - 127.0.0.1
+[2025-07-29 01:18:39] ERROR: Callback function is not available with promise clients. - GET /api/products - 127.0.0.1
+[2025-07-29 01:18:45] ERROR: Callback function is not available with promise clients. - GET /api/products - 127.0.0.1
+[2025-07-29 01:18:45] ERROR: Callback function is not available with promise clients. - GET /api/products - 127.0.0.1
+[2025-07-29 11:03:58] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-29 13:49:38] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-29 15:28:41] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-29 23:29:41] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-30 00:27:36] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-30 10:45:16] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-30 14:14:20] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-31 13:04:43] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-31 20:25:05] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-31 22:15:59] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-07-31 22:21:00] INFO: 🚀 Secure server running at http://localhost:3001
+[2025-08-01 13:33:15] INFO: 🌐 Environment: undefined
+[2025-08-01 13:33:15] INFO: 🚀 Secure server running at http://localhost:3001
