@@ -1,16 +1,23 @@
-// config/db.js
-const mysql = require('mysql2/promise'); // Use the promise version of mysql2
+const mysql = require('mysql2/promise');
 require('dotenv').config();
 
-// Create a connection pool using environment variables
 const pool = mysql.createPool({
-  host: process.env.DB_HOST || 'localhost',
-  user: process.env.DB_USER || 'root',
-  password: process.env.DB_PASSWORD || '',
-  database: process.env.DB_NAME || 'candles_db',
+  host: process.env.DB_HOST,
+  port: Number(process.env.DB_PORT), // ensure it's a number
+  user: process.env.DB_USER,
+  password: process.env.DB_PASSWORD,
+  database: process.env.DB_NAME,
   waitForConnections: true,
   connectionLimit: 10,
   queueLimit: 0,
+});
+
+// Optional: Log connection config (remove in production)
+console.log('[DB CONFIG]', {
+  host: process.env.DB_HOST,
+  port: process.env.DB_PORT,
+  user: process.env.DB_USER,
+  database: process.env.DB_NAME,
 });
 
 // Test connection on startup
@@ -21,8 +28,8 @@ const pool = mysql.createPool({
     connection.release();
   } catch (err) {
     console.error('❌ MySQL connection failed:', err.message);
-    process.exit(1); // Exit if connection fails
+    process.exit(1);
   }
 })();
 
-module.exports = pool; // Export the pool directly (already promise-based)
+module.exports = pool;
